@@ -12,3 +12,4 @@ This library contains two classes that grant you the control of the motors and s
 
 - [MotorDriverTB6612FNG](MotorDriverTB6612FNG)
 - [MotorDriverTB6612FNG_Easy](MotorDriverTB6612FNG_Easy)
+- [Easing Functions](Easing_Functions)
