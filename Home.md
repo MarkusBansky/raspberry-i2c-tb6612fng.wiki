@@ -10,3 +10,4 @@ To install this library do the following:
 
 This library contains two classes that grant you the control of the motors and some supplemental classes.
 
+[MotorDriverTB6612FNG Documentation]([Class] MotorDriverTB6612FNG)
