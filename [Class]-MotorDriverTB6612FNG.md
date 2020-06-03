@@ -18,6 +18,8 @@ This is it, this call to create an instance of this class would set up the I2C i
 
 Now you are ready to use this driver for your needs.
 
+## Methods
+
 ### standby()
 This function put's your motors into the standby mode. Usually, you don't have to use this by yourself, unless you called `not_standby()` previously.
 
