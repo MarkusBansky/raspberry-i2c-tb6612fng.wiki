@@ -8,6 +8,6 @@ To install this library do the following:
 2. Run in console: `python3 -m pip install raspberry-i2c-tb6612fng`
 3. DONE!
 
-This library contains two classes that grant you the control of the motors and some supplemental classes.
+This library contains two classes that grant you the control of the motors and some supplemental classes:
 
-[MotorDriverTB6612FNG](https://github.com/MarkusBansky/raspberry-i2c-tb6612fng/wiki/%5BClass%5D-MotorDriverTB6612FNG)
+Class [MotorDriverTB6612FNG](https://github.com/MarkusBansky/raspberry-i2c-tb6612fng/wiki/%5BClass%5D-MotorDriverTB6612FNG)
