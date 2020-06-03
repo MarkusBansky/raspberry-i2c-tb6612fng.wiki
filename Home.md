@@ -10,4 +10,5 @@ To install this library do the following:
 
 This library contains two classes that grant you the control of the motors and some supplemental classes:
 
-- [MotorDriverTB6612FNG](https://github.com/MarkusBansky/raspberry-i2c-tb6612fng/wiki/%5BClass%5D-MotorDriverTB6612FNG)
+- [MotorDriverTB6612FNG](MotorDriverTB6612FNG)
+- [MotorDriverTB6612FNG_Easy](MotorDriverTB6612FNG_Easy)
